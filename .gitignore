@@ -1,0 +1,7 @@
+*.zip
+*.tar.gz
+*.exe
+*.app/
+__pycache__/
+.env
+.DS_Store

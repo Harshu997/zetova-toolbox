@@ -1,0 +1,10 @@
+# Testing evidence - first public v1.0.0
+
+Tests use newly created synthetic lab folders and files only. No personal paths or raw logs are published.
+
+Windows 11 x64: exact final source passed nine core checks, including SHA-256, cancellation, deterministic manifests, comparison, hardlink, native shortcut/junction, no-follow and verified migration. Successful symbolic-link creation was skipped due to account privilege; error handling was verified. Eight new adversarial checks passed: trailing-space Windows refusal, same-size late edit detection, exclusive rename of an existing directory, destination race, backup race, rollback race, late original write after destination commit and actual NTFS alternate data stream refusal. GUI tests covered all routes, wizard inputs, DnD initialization, theme and copy/refuse-only drop action.
+
+macOS Sequoia 15 Intel: nine core checks and ten safety regressions passed, including exact POSIX whitespace/colon/backslash paths, meaningful extended attribute/resource fork refusal, exclusive native rename and collision-safe rollback, late writer rollback, same-size mutation rejection and physical ancestor collision. Independent native Finder alias and drag/drop copy/refuse checks passed. The source, frozen app and extracted portable package all passed GUI tests; the ad-hoc signature was verified. Apple Silicon and Rosetta operation were not tested.
+Linux x86_64 Debian 13, glibc 2.41: eight core checks, nine safety regressions, five Linux-specific tests and three additional collision/race tests passed. The extracted frozen GUI smoke passed, and an actual File Integrity verification of synthetic abc content returned MATCH. Native symbolic/hard links, freedesktop Type=Link without Exec, POSIX exact filename handling, extended attribute refusal, exclusive rename and recovery passed. The tar package preserves executable permissions. Maximum observed imported glibc symbol version was GLIBC_2.38. Ubuntu and other distributions, older libraries, ARM and musl are unverified.
+
+These checks establish tested behavior, not a security guarantee, exhaustive metadata backup, or universal compatibility.

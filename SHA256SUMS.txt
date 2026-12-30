@@ -1,0 +1,3 @@
+a76c57e0bce31135cab0ac7ff1c92fd1010294af5ef7a3cb95b0b1ab3335e6d5  Zetova-Toolbox-1.0.0-Windows-x64-Portable.zip
+f4516ec5a19e0684226ff0b82974fac85ce5ca95d1dd3148aace68671dcff276  Zetova-Toolbox-1.0.0-macOS-Intel-Portable.zip
+e7a2d054e3f5abb9a860b49b5d37e48cf0413da46d5a54b9c850fedb9d90c137  Zetova-Toolbox-1.0.0-Linux-x86_64.tar.gz
